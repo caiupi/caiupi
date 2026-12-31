@@ -1,8 +1,8 @@
 # Hi, I'm Bajron 👋
 
-Java Backend Engineer based in Florence, Italy. I work on private banking applications and financial data flows.
+Software Engineer based in Florence, Italy. I work on wealth management and private banking applications, specialised in Java backend.
 
-- **Core:** Java, Spring, Kafka, Hibernate/JPA, SQL Server, PostgreSQL
+- **Core:** Java, Spring Boot, Kafka, Hibernate/JPA, SQL Server, PostgreSQL
 - **Also:** React, JavaScript, Linux
 - **Languages:** Italian, Albanian, English
 
